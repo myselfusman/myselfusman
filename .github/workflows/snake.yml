@@ -1,6 +1,7 @@
 # Every 6 hours (and on every push to main):
 #  1. generates the contribution "snake" from YOUR own commit graph
 #  2. saves a fresh copy of the stats card (kgnio/github-profile-stats-card)
+#  3. rebuilds the project cards with live branch info (tools/sections.py)
 # and publishes both to the `output` branch of this repo.
 # If the stats service is down, the previous copy of the card is kept.
 name: Generate snake animation
@@ -20,6 +21,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
       - name: Generate SVGs
         uses: Platane/snk@v3
         with:
@@ -42,6 +46,17 @@ jobs:
             curl -fsSL --max-time 30 "$old" -o card/stats-card.svg || true
           fi
           if [ -s card/stats-card.svg ]; then sudo cp card/stats-card.svg dist/stats-card.svg; fi
+
+      - name: Build project cards with live branch info
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 -I tools/fetch_branches.py "${{ github.repository_owner }}" \
+            github-actions-ec2-deploy DevOps-Terminal-Portfolio hybrid-portfolio > tools/branches.json
+          cat tools/branches.json
+          mkdir -p cards
+          python3 -I tools/sections.py tools/icons9 cards
+          sudo cp cards/card-*.svg dist/
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4

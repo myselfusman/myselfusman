@@ -31,10 +31,10 @@
 <a href="#projects"><img src="./assets/sec-projects.svg" width="100%" alt="Projects" /></a>
 
 <p align="center">
-  <a href="https://github.com/myselfusman/github-actions-ec2-deploy"><img src="./assets/card-ec2.svg" width="49%" alt="github-actions-ec2-deploy: GitHub Actions pipeline deploying a Next.js app to AWS EC2" /></a>
-  <a href="https://github.com/myselfusman/DevOps-Terminal-Portfolio"><img src="./assets/card-terminal.svg" width="49%" alt="DevOps-Terminal-Portfolio: terminal-style portfolio website" /></a>
-  <a href="https://github.com/myselfusman/hybrid-portfolio"><img src="./assets/card-portfolio.svg" width="49%" alt="hybrid-portfolio: my main DevOps portfolio website" /></a>
-  <a href="#projects"><img src="./assets/card-labs.svg" width="49%" alt="DevOps labs: Docker Compose networking, Nginx reverse proxy, Ubuntu server administration" /></a>
+  <a href="https://github.com/myselfusman/github-actions-ec2-deploy"><img src="https://raw.githubusercontent.com/myselfusman/myselfusman/output/card-ec2.svg" width="49%" alt="github-actions-ec2-deploy: GitHub Actions pipeline deploying a Next.js app to AWS EC2" /></a>
+  <a href="https://github.com/myselfusman/DevOps-Terminal-Portfolio"><img src="https://raw.githubusercontent.com/myselfusman/myselfusman/output/card-terminal.svg" width="49%" alt="DevOps-Terminal-Portfolio: terminal-style portfolio website" /></a>
+  <a href="https://github.com/myselfusman/hybrid-portfolio"><img src="https://raw.githubusercontent.com/myselfusman/myselfusman/output/card-portfolio.svg" width="49%" alt="hybrid-portfolio: my main DevOps portfolio website" /></a>
+  <a href="#projects"><img src="https://raw.githubusercontent.com/myselfusman/myselfusman/output/card-labs.svg" width="49%" alt="DevOps labs: Docker Compose networking, Nginx reverse proxy, Ubuntu server administration" /></a>
 </p>
 
 <br/>

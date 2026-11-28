@@ -1,15 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="5+ years in production, 100+ websites shipped, 11 countries served, 11 certifications">
   <rect x="1" y="1" width="282" height="166" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
-  <rect x="24" y="1" width="48" height="4" rx="2" fill="#0969da"/>
+  <clipPath id="c0"><rect x="1" y="1" width="282" height="166" rx="14"/></clipPath>
+  <rect x="1" y="1" width="282" height="4" fill="#0969da" clip-path="url(#c0)"/>
   <text x="142" y="92" text-anchor="middle" font-family="'Segoe UI','Inter',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-weight="800" font-size="58" fill="#1f2328">5+</text>
   <text x="142" y="132" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="17" letter-spacing="1" fill="#59636e">YEARS IN PRODUCTION</text><rect x="306" y="1" width="282" height="166" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
-  <rect x="329" y="1" width="48" height="4" rx="2" fill="#0969da"/>
+  <clipPath id="c1"><rect x="306" y="1" width="282" height="166" rx="14"/></clipPath>
+  <rect x="306" y="1" width="282" height="4" fill="#0969da" clip-path="url(#c1)"/>
   <text x="447" y="92" text-anchor="middle" font-family="'Segoe UI','Inter',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-weight="800" font-size="58" fill="#1f2328">100+</text>
   <text x="447" y="132" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="17" letter-spacing="1" fill="#59636e">WEBSITES SHIPPED</text><rect x="611" y="1" width="282" height="166" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
-  <rect x="634" y="1" width="48" height="4" rx="2" fill="#0969da"/>
+  <clipPath id="c2"><rect x="611" y="1" width="282" height="166" rx="14"/></clipPath>
+  <rect x="611" y="1" width="282" height="4" fill="#0969da" clip-path="url(#c2)"/>
   <text x="752" y="92" text-anchor="middle" font-family="'Segoe UI','Inter',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-weight="800" font-size="58" fill="#1f2328">11</text>
   <text x="752" y="132" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="17" letter-spacing="1" fill="#59636e">COUNTRIES SERVED</text><rect x="916" y="1" width="282" height="166" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
-  <rect x="939" y="1" width="48" height="4" rx="2" fill="#0969da"/>
+  <clipPath id="c3"><rect x="916" y="1" width="282" height="166" rx="14"/></clipPath>
+  <rect x="916" y="1" width="282" height="4" fill="#0969da" clip-path="url(#c3)"/>
   <text x="1057" y="92" text-anchor="middle" font-family="'Segoe UI','Inter',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-weight="800" font-size="58" fill="#1f2328">11</text>
   <text x="1057" y="132" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="17" letter-spacing="1" fill="#59636e">CERTIFICATIONS</text>
 </svg>

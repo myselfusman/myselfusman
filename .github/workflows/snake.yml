@@ -1,10 +1,13 @@
-# Generates the contribution "snake" animation from YOUR own commit graph
-# and pushes it to the `output` branch of this repo (myselfusman/myselfusman).
+# Every 6 hours (and on every push to main):
+#  1. generates the contribution "snake" from YOUR own commit graph
+#  2. saves a fresh copy of the stats card (kgnio/github-profile-stats-card)
+# and publishes both to the `output` branch of this repo.
+# If the stats service is down, the previous copy of the card is kept.
 name: Generate snake animation
 
 on:
   schedule:
-    - cron: "0 0 * * *" # once a day
+    - cron: "17 */6 * * *" # every 6 hours
   workflow_dispatch: # allow manual run from the Actions tab
   push:
     branches: [main]
@@ -24,6 +27,19 @@ jobs:
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
+
+      - name: Save a fresh copy of the stats card
+        run: |
+          mkdir -p card
+          card="https://kgnio-profile-card.vercel.app/api/card?user=${{ github.repository_owner }}&theme=midnight"
+          old="https://raw.githubusercontent.com/${{ github.repository }}/output/stats-card.svg"
+          if curl -fsSL --max-time 60 "$card" -o card/stats-card.svg && grep -q "<svg" card/stats-card.svg; then
+            echo "Fetched a fresh stats card"
+          else
+            echo "Stats service unavailable, keeping the previous card"
+            curl -fsSL --max-time 30 "$old" -o card/stats-card.svg || true
+          fi
+          if [ -s card/stats-card.svg ]; then sudo cp card/stats-card.svg dist/stats-card.svg; fi
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4

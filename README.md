@@ -9,7 +9,7 @@
   <a href="https://devops.myselfusman.com/Usman_Siddique_DevOps_Engineer.pdf"><img src="./assets/btn-resume.svg" height="54" alt="Resume" /></a>
   <a href="https://www.linkedin.com/in/myself-usman/"><img src="./assets/btn-linkedin.svg" height="54" alt="LinkedIn" /></a>
   <a href="mailto:contact@myselfusman.com"><img src="./assets/btn-email.svg" height="54" alt="Email" /></a>
-  <a href="https://wa.me/923046101141"><img src="./assets/btn-whatsapp.svg" height="54" alt="WhatsApp +92 304 6101141" /></a>
+  <a href="https://wa.me/923046101141"><img src="./assets/btn-whatsapp.svg" height="54" alt="WhatsApp" /></a>
 </p>
 
 <a href="#stats"><img src="./assets/stats-dark.svg" width="100%" alt="5+ years in production, 100+ websites shipped, 11 countries served, 11 certifications" /></a>
@@ -60,7 +60,7 @@
 
 <p align="center">
   <a href="mailto:contact@myselfusman.com"><img src="./assets/btn-email.svg" height="54" alt="Email" /></a>
-  <a href="https://wa.me/923046101141"><img src="./assets/btn-whatsapp.svg" height="54" alt="WhatsApp +92 304 6101141" /></a>
+  <a href="https://wa.me/923046101141"><img src="./assets/btn-whatsapp.svg" height="54" alt="WhatsApp" /></a>
   <a href="https://www.linkedin.com/in/myself-usman/"><img src="./assets/btn-linkedin.svg" height="54" alt="LinkedIn" /></a>
 </p>
 

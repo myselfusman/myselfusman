@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1080" height="260" viewBox="0 0 1080 260" fill="none"
+  xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub stats card">
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1080" y2="260" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#070B14"/>
+      <stop offset="1" stop-color="#0B1220"/>
+    </linearGradient>
+
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60A5FA"/><stop offset="0.5" stop-color="#A78BFA"/><stop offset="1" stop-color="#34D399"/>
+    </linearGradient>
+
+    <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#60A5FA" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#60A5FA" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8"
+        stdDeviation="12"
+        flood-color="#000000"
+        flood-opacity="0.22" />
+    </filter>
+
+    <style>
+      text { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto; dominant-baseline: alphabetic; }
+    </style>
+  </defs>
+
+  <rect x="14" y="14" width="1052" height="232"
+    rx="20" fill="url(#bg)"
+    stroke="#1F2937"
+    stroke-width="1"
+    filter="url(#shadow)" />
+
+  <path d="M720 14
+    L940 14
+    L1040 246
+    L820 246 Z"
+    fill="url(#accent)" opacity="0.07" />
+  <line x1="430" y1="52" x2="430" y2="208"
+      stroke="#1F2937"
+      stroke-width="1" />
+  <line x1="750" y1="52" x2="750" y2="208"
+      stroke="#1F2937"
+      stroke-width="1" />
+
+  <g transform="translate(48,58)">
+    <rect x="0" y="0" width="340" height="96"
+      rx="14"
+      fill="#0A0F1A"
+      stroke="#1F2937" />
+
+    <line x1="14" y1="14.00"
+          x2="326.00" y2="14.00"
+          stroke="#1F2937"
+          opacity="0.55" /><line x1="14" y1="31.00"
+          x2="326.00" y2="31.00"
+          stroke="#1F2937"
+          opacity="0.55" /><line x1="14" y1="48.00"
+          x2="326.00" y2="48.00"
+          stroke="#1F2937"
+          opacity="0.55" /><line x1="14" y1="65.00"
+          x2="326.00" y2="65.00"
+          stroke="#1F2937"
+          opacity="0.55" /><line x1="14" y1="82.00"
+          x2="326.00" y2="82.00"
+          stroke="#1F2937"
+          opacity="0.55" />
+
+    
+    <path d="M 14.00 26.36 L 24.76 72.73 L 35.52 54.18 L 46.28 82.00 L 57.03 72.73 L 67.79 82.00 L 78.55 60.36 L 89.31 17.09 L 100.07 23.27 L 110.83 72.73 L 121.59 14.00 L 132.34 38.73 L 143.10 78.91 L 153.86 82.00 L 164.62 48.00 L 175.38 69.64 L 186.14 69.64 L 196.90 82.00 L 207.66 72.73 L 218.41 75.82 L 229.17 82.00 L 239.93 72.73 L 250.69 60.36 L 261.45 17.09 L 272.21 20.18 L 282.97 75.82 L 293.72 78.91 L 304.48 82.00 L 315.24 78.91 L 326.00 82.00 L 326.00 82.00 L 14.00 82.00 Z" fill="url(#chartFill)" />
+    <path d="M 14.00 26.36 L 24.76 72.73 L 35.52 54.18 L 46.28 82.00 L 57.03 72.73 L 67.79 82.00 L 78.55 60.36 L 89.31 17.09 L 100.07 23.27 L 110.83 72.73 L 121.59 14.00 L 132.34 38.73 L 143.10 78.91 L 153.86 82.00 L 164.62 48.00 L 175.38 69.64 L 186.14 69.64 L 196.90 82.00 L 207.66 72.73 L 218.41 75.82 L 229.17 82.00 L 239.93 72.73 L 250.69 60.36 L 261.45 17.09 L 272.21 20.18 L 282.97 75.82 L 293.72 78.91 L 304.48 82.00 L 315.24 78.91 L 326.00 82.00" stroke="url(#accent)"
+      stroke-width="2.6" fill="none" />
+  
+
+    <text x="14" y="93.00"
+      fill="#D1D5DB"
+      font-size="13">
+      Last 30 days
+    </text>
+
+    <text x="326.00" y="18"
+      text-anchor="end"
+      fill="#D1D5DB"
+      font-size="13">
+      total 199 · peak 22
+    </text>
+
+    <g transform="translate(0,134)">
+      <text x="0" y="0"
+        fill="#E5E7EB"
+        font-size="30"
+        font-weight="800">
+        622
+      </text>
+
+      <text x="104" y="0"
+        fill="#F3F4F6"
+        font-size="14"
+        font-weight="600">
+        Total contributions
+      </text>
+
+      <text x="0" y="30"
+        fill="#D1D5DB"
+        font-size="14">
+        Last active
+      </text>
+
+      <text x="74" y="30"
+        fill="#E5E7EB"
+        font-size="14"
+        font-weight="650">
+        2026-12-04
+      </text>
+    </g>
+  </g>
+
+  <g>
+    <circle cx="590" cy="108" r="52"
+      stroke="#1F2937"
+      stroke-width="10" />
+
+    <circle cx="590" cy="108" r="52"
+      stroke="url(#accent)"
+      stroke-width="10"
+      stroke-linecap="round"
+      stroke-dasharray="0.00 326.73"
+      transform="rotate(-90 590 108)" />
+
+    <text x="590" y="124.00"
+      text-anchor="middle"
+      fill="#E5E7EB"
+      font-size="40"
+      font-weight="850">
+      0
+    </text>
+
+    <text x="590" y="190.00"
+      text-anchor="middle"
+      fill="#F3F4F6"
+      font-size="14"
+      font-weight="400">
+      0-day commit streak
+    </text>
+
+    <text x="590" y="210.00"
+      text-anchor="middle"
+      fill="#D1D5DB"
+      font-size="14"
+      font-weight="400">
+      Coding consistently for 0 days in a row.
+    </text>
+  </g>
+
+  <g transform="translate(778,66)">
+    
+        <g transform="translate(0,0)">
+          <g transform="translate(0,-15)">
+            <svg x="0" y="0" width="20" height="20"
+              viewBox="0 0 24 24" fill="none"
+              xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2.2l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.7 6.1 20.2l1.2-6.5-4.8-4.6 6.6-.9L12 2.2z" fill="#22C55E" opacity="0.95"/>
+            </svg>
+          </g>
+
+          <text x="30" y="0"
+            fill="#22C55E"
+            font-size="14.5"
+            font-weight="650">
+            Total Stars:
+          </text>
+
+          <text x="186" y="0"
+            fill="#86EFAC"
+            font-size="14.5"
+            font-weight="850">
+            4
+          </text>
+        </g>
+        <g transform="translate(0,32)">
+          <g transform="translate(0,-15)">
+            <svg x="0" y="0" width="20" height="20"
+              viewBox="0 0 24 24" fill="none"
+              xmlns="http://www.w3.org/2000/svg">
+              <path d="M9 12a3 3 0 1 0 6 0Zm-7 0h4m8 0h8" stroke="#22C55E"
+              stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round"
+              opacity="0.95" />
+            </svg>
+          </g>
+
+          <text x="30" y="0"
+            fill="#22C55E"
+            font-size="14.5"
+            font-weight="650">
+            Total Commits:
+          </text>
+
+          <text x="186" y="0"
+            fill="#86EFAC"
+            font-size="14.5"
+            font-weight="850">
+            64
+          </text>
+        </g>
+        <g transform="translate(0,64)">
+          <g transform="translate(0,-15)">
+            <svg x="0" y="0" width="20" height="20"
+              viewBox="0 0 24 24" fill="none"
+              xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 4v16m0-13a2 2 0 1 0 0-4Zm0 14a2 2 0 1 0 0-4Zm6-14h6a2 2 0 0 1 2 2v7m0 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z" stroke="#22C55E"
+              stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round"
+              opacity="0.95" />
+            </svg>
+          </g>
+
+          <text x="30" y="0"
+            fill="#22C55E"
+            font-size="14.5"
+            font-weight="650">
+            Total PRs:
+          </text>
+
+          <text x="186" y="0"
+            fill="#86EFAC"
+            font-size="14.5"
+            font-weight="850">
+            6
+          </text>
+        </g>
+        <g transform="translate(0,96)">
+          <g transform="translate(0,-15)">
+            <svg x="0" y="0" width="20" height="20"
+              viewBox="0 0 24 24" fill="none"
+              xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2a10 10 0 1 0 0 20Zm0 6v6m0 4h.01" stroke="#22C55E"
+              stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round"
+              opacity="0.95" />
+            </svg>
+          </g>
+
+          <text x="30" y="0"
+            fill="#22C55E"
+            font-size="14.5"
+            font-weight="650">
+            Total Issues:
+          </text>
+
+          <text x="186" y="0"
+            fill="#86EFAC"
+            font-size="14.5"
+            font-weight="850">
+            0
+          </text>
+        </g>
+        <g transform="translate(0,128)">
+          <g transform="translate(0,-15)">
+            <svg x="0" y="0" width="20" height="20"
+              viewBox="0 0 24 24" fill="none"
+              xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 6h16M4 10h16M4 14h16M4 18h16" stroke="#22C55E"
+              stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round"
+              opacity="0.95" />
+            </svg>
+          </g>
+
+          <text x="30" y="0"
+            fill="#22C55E"
+            font-size="14.5"
+            font-weight="650">
+            Contributed to:
+          </text>
+
+          <text x="186" y="0"
+            fill="#86EFAC"
+            font-size="14.5"
+            font-weight="850">
+            7
+          </text>
+        </g>
+  </g>
+
+</svg>
